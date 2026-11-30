@@ -1,1 +1,21 @@
+1) how to apply a custom validation rule when normal rule written in a way that it will satisify in future.
+example when license will expire in future then trust of record should degrade by 10% but as if these kind of records will 
+not get decay in future, until unless there is update on record.
+to handle this a custom procedure is written and identify records set to restage with flag , then this kind of record automatically
+started degrading the trust.
+
+2) how a SQL procedure can be used inside MDM.
+create package and procedure and make entry inside
+C_REPOS_TABLE_OBJECT , through SIF API custom ojbect, once entry made by running SIF you can see the procedure under 
+
+3) ideally null to null match matches any two records which is identical or having null data.
+but its been noticed when both this kind of records found and record count is more than 2 then informatica not able 
+to match and merge this kind of records, to do so first 
+              null to null rule
+              null to not null rule 
+
+
+
+
+
 
