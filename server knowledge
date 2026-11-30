@@ -9,4 +9,17 @@ d) configration status
 
 2) how to change the generation of number of files for logs in informtica 
 
+3) when server restarts happend what actually happend
+below .ear files get deployed
+hub server
+-siperian mrm
+-entity 360
+-provisioning
+-uiwebapp
+
+cleanse server
+-siperian mrm cleanse
+activos ear files
+to stop jboss --the process of jboss is killed due to which the ports are closed down and it stop servicing mdm request
+
     
