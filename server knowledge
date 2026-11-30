@@ -1,1 +1,12 @@
+below are few server related questions 
+1) how you changed the propertly in debug mode in informatica MDM.
+LOGS are stored at two places 1) hub server 2) cleanse server 
+change the flowing propertly in log4j2.xml to DEBUG instead of INFO
+a) comm.informatica 
+b) comm.siperian 
+c) comm.delos 
+d) configration status
 
+2) how to change the generation of number of files for logs in informtica 
+
+    
